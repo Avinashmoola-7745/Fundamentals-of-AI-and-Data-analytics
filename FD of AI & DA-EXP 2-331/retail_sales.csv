@@ -1,0 +1,13 @@
+OrderID,Date,Product,Category,City,Quantity,Price
+101,2026-01-05,Mouse,Electronics,Hyderabad,2,500
+102,2026-01-06,Keyboard,Electronics,Bengaluru,1,1200
+103,2026-01-06,Notebook,Stationery,Hyderabad,5,80
+104,2026-01-07,Pen Pack,Stationery,,3,150
+105,2026-01-08,Headphones,Electronics,Chennai,2,$1500
+106,2026-01-09,Water Bottle,Home,Mumbai,4,
+107,2026-01-10,Lamp,Home,Hyderabad,,900
+108,2026-01-11,Backpack,Accessories,Delhi,1,1800
+109,2026-01-12,USB Cable,Electronics,Bengaluru,3,abc
+110,2026-01-13,Mug,Home,Chennai,2,250
+101,2026-01-05,Mouse,Electronics,Hyderabad,2,500
+103,2026-01-06,Notebook,Stationery,Hyderabad,5,80

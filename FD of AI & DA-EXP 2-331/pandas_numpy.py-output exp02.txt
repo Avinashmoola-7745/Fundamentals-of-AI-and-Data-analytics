@@ -1,0 +1,114 @@
+Microsoft Windows [Version 10.0.26300.10251]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\avina>cd /d E:\python_lab_exp02
+
+E:\python_lab_exp02>python pandas_numpy.py
+=== 1. RAW DATASET INSPECTION ===
+Shape (rows, columns): (12, 7)
+
+First 5 rows:
+   OrderID        Date     Product     Category       City  Quantity  Price
+0      101  2026-01-05       Mouse  Electronics  Hyderabad       2.0    500
+1      102  2026-01-06    Keyboard  Electronics  Bengaluru       1.0   1200
+2      103  2026-01-06    Notebook   Stationery  Hyderabad       5.0     80
+3      104  2026-01-07    Pen Pack   Stationery        NaN       3.0    150
+4      105  2026-01-08  Headphones  Electronics    Chennai       2.0  $1500
+
+Structure (info):
+<class 'pandas.DataFrame'>
+RangeIndex: 12 entries, 0 to 11
+Data columns (total 7 columns):
+ #   Column    Non-Null Count  Dtype
+---  ------    --------------  -----
+ 0   OrderID   12 non-null     int64
+ 1   Date      12 non-null     str
+ 2   Product   12 non-null     str
+ 3   Category  12 non-null     str
+ 4   City      11 non-null     str
+ 5   Quantity  11 non-null     float64
+ 6   Price     11 non-null     str
+dtypes: float64(1), int64(1), str(5)
+memory usage: 804.0 bytes
+
+Missing values (raw):
+OrderID     0
+Date        0
+Product     0
+Category    0
+City        1
+Quantity    1
+Price       1
+dtype: int64
+
+Duplicate rows found: 2
+
+Missing values (after converting bad Price values like 'abc' to NaN):
+OrderID     0
+Date        0
+Product     0
+Category    0
+City        1
+Quantity    1
+Price       2
+dtype: int64
+
+=== 2. CLEANED DATASET ===
+   OrderID       Date       Product     Category       City  Quantity   Price   Total
+0      101 2026-01-05         Mouse  Electronics  Hyderabad         2   500.0  1000.0
+1      102 2026-01-06      Keyboard  Electronics  Bengaluru         1  1200.0  1200.0
+2      103 2026-01-06      Notebook   Stationery  Hyderabad         5    80.0   400.0
+3      104 2026-01-07      Pen Pack   Stationery    Unknown         3   150.0   450.0
+4      105 2026-01-08    Headphones  Electronics    Chennai         2  1500.0  3000.0
+5      106 2026-01-09  Water Bottle         Home     Mumbai         4   700.0  2800.0
+6      107 2026-01-10          Lamp         Home  Hyderabad         2   900.0  1800.0
+7      108 2026-01-11      Backpack  Accessories      Delhi         1  1800.0  1800.0
+8      109 2026-01-12     USB Cable  Electronics  Bengaluru         3   700.0  2100.0
+9      110 2026-01-13           Mug         Home    Chennai         2   250.0   500.0
+
+Cleaned data types:
+OrderID              int64
+Date        datetime64[us]
+Product                str
+Category               str
+City                   str
+Quantity             int64
+Price              float64
+Total              float64
+dtype: object
+
+=== 3. FILTERED ORDERS (Total > 1500) ===
+   OrderID       Date       Product     Category       City  Quantity   Price   Total
+4      105 2026-01-08    Headphones  Electronics    Chennai         2  1500.0  3000.0
+5      106 2026-01-09  Water Bottle         Home     Mumbai         4   700.0  2800.0
+6      107 2026-01-10          Lamp         Home  Hyderabad         2   900.0  1800.0
+7      108 2026-01-11      Backpack  Accessories      Delhi         1  1800.0  1800.0
+8      109 2026-01-12     USB Cable  Electronics  Bengaluru         3   700.0  2100.0
+
+=== 4. SORTED ORDERS (Highest Total First) ===
+   OrderID       Product     Category       City   Total
+4      105    Headphones  Electronics    Chennai  3000.0
+5      106  Water Bottle         Home     Mumbai  2800.0
+8      109     USB Cable  Electronics  Bengaluru  2100.0
+6      107          Lamp         Home  Hyderabad  1800.0
+7      108      Backpack  Accessories      Delhi  1800.0
+1      102      Keyboard  Electronics  Bengaluru  1200.0
+0      101         Mouse  Electronics  Hyderabad  1000.0
+9      110           Mug         Home    Chennai   500.0
+3      104      Pen Pack   Stationery    Unknown   450.0
+2      103      Notebook   Stationery  Hyderabad   400.0
+
+=== 5. CATEGORY SUMMARY (Group & Aggregate) ===
+             Orders  Total_Units  Total_Sales  Avg_Order
+Category
+Accessories       1            1       1800.0     1800.0
+Electronics       4            8       7300.0     1825.0
+Home              3            8       5100.0     1700.0
+Stationery        2            8        850.0      425.0
+
+=== 6. NUMPY VECTORIZED VS PYTHON LOOP ===
+Items processed : 1,000,000
+Python loop time: 0.07538 seconds
+NumPy time      : 0.00253 seconds
+Speedup factor  : 29.80x faster
+Results match   : True
