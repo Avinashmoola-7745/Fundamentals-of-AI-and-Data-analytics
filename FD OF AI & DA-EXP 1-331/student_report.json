@@ -1,0 +1,91 @@
+{
+  "source": "REST API",
+  "count": 5,
+  "students": [
+    {
+      "id": 1,
+      "name": "Ananya Reddy",
+      "marks": {
+        "math": 88,
+        "physics": 82,
+        "python": 94
+      },
+      "total": 264,
+      "average": 88.0,
+      "grade": "A",
+      "extra": {
+        "email": "Sincere@april.biz",
+        "city": "Gwenborough",
+        "org": "Romaguera-Crona"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Karthik Rao",
+      "marks": {
+        "math": 74,
+        "physics": 69,
+        "python": 79
+      },
+      "total": 222,
+      "average": 74.0,
+      "grade": "B",
+      "extra": {
+        "email": "Shanna@melissa.tv",
+        "city": "Wisokyburgh",
+        "org": "Deckow-Crist"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Sneha Nair",
+      "marks": {
+        "math": 92,
+        "physics": 95,
+        "python": 91
+      },
+      "total": 278,
+      "average": 92.67,
+      "grade": "A+",
+      "extra": {
+        "email": "Nathan@yesenia.net",
+        "city": "McKenziehaven",
+        "org": "Romaguera-Jacobson"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Rohan Verma",
+      "marks": {
+        "math": 58,
+        "physics": 62,
+        "python": 64
+      },
+      "total": 184,
+      "average": 61.33,
+      "grade": "C",
+      "extra": {
+        "email": "Julianne.OConner@kory.org",
+        "city": "South Elvis",
+        "org": "Robel-Corkery"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Priya Sharma",
+      "marks": {
+        "math": 45,
+        "physics": 48,
+        "python": 52
+      },
+      "total": 145,
+      "average": 48.33,
+      "grade": "F",
+      "extra": {
+        "email": "Lucio_Hettinger@annie.ca",
+        "city": "Roscoeview",
+        "org": "Keebler LLC"
+      }
+    }
+  ]
+}

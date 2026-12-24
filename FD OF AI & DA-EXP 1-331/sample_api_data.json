@@ -1,0 +1,7 @@
+[
+  {"id": 1, "email": "ananya@example.com", "company": {"name": "TechNova Labs"}, "address": {"city": "Hyderabad"}},
+  {"id": 2, "email": "karthik@example.com", "company": {"name": "Deccan Soft"}, "address": {"city": "Secunderabad"}},
+  {"id": 3, "email": "sneha@example.com", "company": {"name": "CyberGrid AI"}, "address": {"city": "Bengaluru"}},
+  {"id": 4, "email": "rohan@example.com", "company": {"name": "PixelCore Studio"}, "address": {"city": "Pune"}},
+  {"id": 5, "email": "priya@example.com", "company": {"name": "ByteCraft Systems"}, "address": {"city": "Chennai"}}
+]
